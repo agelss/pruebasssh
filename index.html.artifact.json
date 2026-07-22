@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "index.html",
+  "entry": "index.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-07-21T14:57:01.176Z",
+  "updatedAt": "2026-07-21T15:02:55.943Z",
+  "metadata": {
+    "inferred": true
+  }
+}
